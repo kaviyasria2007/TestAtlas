@@ -33,7 +33,7 @@ let userModel=mongoose.model("users",userSchema);
 
 app.post("/register",(req,res)=>{
     let body=req.body;
-    userModel.create()
+    userModel.create(body)
     .then(()=>{
         res.send("User registered")
     })
