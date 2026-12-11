@@ -35,7 +35,7 @@ app.post("/register",(req,res)=>{
     let body=req.body;
     userModel.create()
     .then(()=>{
-        console.log("User registered")
+        res.send("User registered")
     })
     .catch((err)=>{
         console.log(err)
@@ -44,7 +44,7 @@ app.post("/register",(req,res)=>{
 app.get("/users",(req,res)=>{
     userModel.find()
     .then((data)=>{
-        console.log(data)
+        res.send(data)
     })
     .catch((err)=>{
         console.log(err)
